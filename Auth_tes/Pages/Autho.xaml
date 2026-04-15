@@ -1,0 +1,36 @@
+﻿<Page x:Class="Auth_tes.Pages.Autho"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Auth_tes.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Autho">
+
+    <Grid>
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Width="300">
+            <TextBlock Text="Авторизация" FontSize="24" HorizontalAlignment="Center" Margin="10"/>
+
+            <TextBlock Text="Логин"/>
+            <TextBox x:Name="tbLogin" Margin="0,5"/>
+
+            <TextBlock Text="Пароль"/>
+            <PasswordBox x:Name="pbPassword" Margin="0,5"/>
+
+            <StackPanel x:Name="stackCaptcha" Visibility="Collapsed" Margin="0,10">
+                <TextBlock x:Name="tblCaptcha" Text="CAPTCHA" 
+                           FontSize="22" HorizontalAlignment="Center" 
+                           FontStyle="Italic" TextDecorations="Strikethrough" 
+                           Background="#F0F0F0" Padding="10"/>
+                <TextBlock Text="Введите символы с картинки:"/>
+                <TextBox x:Name="tbCaptcha" Margin="0,5"/>
+            </StackPanel>
+
+            <Button x:Name="btnEnter" Content="Войти" 
+                    Click="btnEnter_Click" Height="35" Margin="0,15,0,5"/>
+            <Button x:Name="btnGuest" Content="Войти как гость" 
+                    Click="btnGuest_Click" Background="Transparent" BorderThickness="0"/>
+        </StackPanel>
+    </Grid>
+</Page>
