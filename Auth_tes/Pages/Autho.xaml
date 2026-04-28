@@ -25,6 +25,12 @@
                            Background="#F0F0F0" Padding="10"/>
                 <TextBlock Text="Введите символы с картинки:"/>
                 <TextBox x:Name="tbCaptcha" Margin="0,5"/>
+                <TextBlock x:Name="tblTimer" 
+                    Text="Попробуйте снова через: 10" 
+                    Foreground="Red" 
+                    HorizontalAlignment="Center" 
+                    Visibility="Collapsed" 
+                    Margin="0,5"/>
             </StackPanel>
 
             <Button x:Name="btnEnter" Content="Войти" 

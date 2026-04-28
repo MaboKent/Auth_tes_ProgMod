@@ -19,7 +19,11 @@ namespace Auth_tes.Models
             : base("name=StrKompEntities")
         {
         }
-    
+        static public StrKompEntities GetContext()
+        {
+            return new StrKompEntities();
+        }
+
         protected override void OnModelCreating(DbModelBuilder modelBuilder)
         {
             throw new UnintentionalCodeFirstException();
